@@ -1,5 +1,7 @@
 Folgende REST Schnittstellen stehen derzeit zur Verfügung:
 
+### Abotypen
+
 URL | Method | Parameter | Beschreibung
 ------------- | -------------| -------------| -------------
 /abotypen | GET | - | Liste der Abotypen
