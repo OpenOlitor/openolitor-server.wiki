@@ -15,3 +15,12 @@ Folgende Schritte müssen bei der Einführung von neuen Entitäten durchgeführt
 2. Erstellen Route mit entity(as[])
 3. Definition Json Format für as Einlesen der Entität
 4. Handling des EntityInsertEvent im Modulspezifischen InsertService
+
+### Abfragen eines Detaileintrages
+Falls ein anderes Detail-Objekt erforderlich ist, als das Tabellenobjekt
+1. Definition des Detail-Objektes
+2. Definition des Json Format des DetailObjektes
+
+Danach
+1. Erstellen Route
+3. Erstellen SQL Abfrage mit Mapping auf das Detailobjekt
