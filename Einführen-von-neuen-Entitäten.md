@@ -22,6 +22,7 @@ Falls ein anderes Detail-Objekt erforderlich ist, als das Tabellenobjekt:
 1. Definition des Detail-Objektes
 2. Definition des Json Format des DetailObjektes
 
-Danach
+Danach:
+
 1. Erstellen Route
 3. Erstellen SQL Abfrage mit Mapping auf das Detailobjekt
