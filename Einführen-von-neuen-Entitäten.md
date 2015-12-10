@@ -14,7 +14,7 @@ Folgende Schritte müssen bei der Einführung von neuen Entitäten durchgeführt
 1. Definition Create Model
 2. Erstellen Route mit entity(as[])
 3. Definition Json Format für as Einlesen der Entität
-4. Handling des EntityInsertEvent im Modulspezifischen InsertService
+4. Handling des EntityInsertEvent im modulspezifischen InsertService
 
 ### Abfragen eines Detaileintrages
 Falls ein anderes Detail-Objekt erforderlich ist, als das Tabellenobjekt:
@@ -31,5 +31,9 @@ Danach:
 1. Definition eines Update Objektes (ohne id)
 2. Erstellen Route
 3. Definition Json Format für as Einlesen der Entität
-4. Handling der EntityUpdatedEvent im Modulspezifischen UpdateService
+4. Handling der EntityUpdatedEvent im modulspezifischen UpdateService
 5. Überschreiben der updateParameters im BaseEntitySQLSyntaxSupport der Entität
+
+### Löschen einer Entität
+1. Erstellen Route
+2. Handling des EntityDeletedEvent im modulspezifischen DeleteService
