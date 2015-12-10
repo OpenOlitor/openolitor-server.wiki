@@ -17,7 +17,8 @@ Folgende Schritte müssen bei der Einführung von neuen Entitäten durchgeführt
 4. Handling des EntityInsertEvent im Modulspezifischen InsertService
 
 ### Abfragen eines Detaileintrages
-Falls ein anderes Detail-Objekt erforderlich ist, als das Tabellenobjekt
+Falls ein anderes Detail-Objekt erforderlich ist, als das Tabellenobjekt:
+
 1. Definition des Detail-Objektes
 2. Definition des Json Format des DetailObjektes
 
