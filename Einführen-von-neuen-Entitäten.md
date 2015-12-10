@@ -14,3 +14,4 @@ Folgende Schritte müssen bei der Einführung von neuen Entitäten durchgeführt
 1. Definition Create Model
 2. Erstellen Route mit entity(as[])
 3. Definition Json Format für as Einlesen der Entität
+4. Handling des EntityInsertEvent im Modulspezifischen InsertService
