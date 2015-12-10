@@ -26,3 +26,10 @@ Danach:
 
 1. Erstellen Route
 3. Erstellen SQL Abfrage mit Mapping auf das Detailobjekt
+
+### Updaten einer Entität
+1. Definition eines Update Objektes (ohne id)
+2. Erstellen Route
+3. Definition Json Format für as Einlesen der Entität
+4. Handling der EntityUpdatedEvent im Modulspezifischen UpdateService
+5. Überschreiben der updateParameters im BaseEntitySQLSyntaxSupport der Entität
