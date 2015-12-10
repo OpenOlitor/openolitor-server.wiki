@@ -9,3 +9,8 @@ Folgende Schritte müssen bei der Einführung von neuen Entitäten durchgeführt
 4.2 Erstellen ParameterBinder für Abfrage (und alle abhängigen Case classes/objects)
 5. Erstellen Json Format zum Ausliefern des Resultates  (und alle abhängigen Case classes/objects)
 6. Erstellen Tabellen-Create und Drop Script bei der DB initialisierung
+
+### Erstellen eines neuen Eintrags
+1. Definition Create Model
+2. Erstellen Route mit entity(as[])
+3. Definition Json Format für as Einlesen der Entität
