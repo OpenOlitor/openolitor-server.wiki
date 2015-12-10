@@ -1,0 +1,10 @@
+Folgende Schritte müssen bei der Einführung von neuen Entitäten durchgeführt werden
+
+### Darstellen der Listeneinträge
+1. Definition des Listenmodels
+2. Erstellen Route
+3. Erstellen SQL Abfrage
+4. BaseEntitySQLSyntaxSupport für die neue Entität
+4.1 Erstellen TypeBinder für Abfrage (und alle abhängigen Case classes/objects)
+4.2 Erstellen ParameterBinder für Abfrage (und alle abhängigen Case classes/objects)
+5. Erstellen Json Format zum Ausliefern des Resultates  (und alle abhängigen Case classes/objects)
