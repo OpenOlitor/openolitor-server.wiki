@@ -23,4 +23,4 @@ Folgende Schritte müssen durchgeführt werden, um ein Deployment von der Konsol
 * Fertig :)
 
 
-In Zukuft können hier Anleitungen weiterer Cloud-Plattformen hinzu kommen.
+In Zukunft können hier Anleitungen weiterer Cloud-Plattformen hinzu kommen.
