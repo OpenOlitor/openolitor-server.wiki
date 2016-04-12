@@ -22,5 +22,11 @@ Folgende Schritte müssen durchgeführt werden, um ein Deployment von der Konsol
 * Applikation in CF pushen: `cf push`
 * Fertig :)
 
+## Zugang zur Datenbank auf CloudFoundry
+Die Datenbank innerhalb der CloudFoundry Infrastruktur ist nicht direkt zugänglich. Das CF-CLI ermöglicht es aber sehr einfach einen Tunnel zu öffnen. Dazu wird das Swisscom [service-connector-Plugin](http://docs.developer.swisscom.com/service-connector/) benötigt.
+Nach der Installation funktioniert das Öffnen eines Ports wie folgt:
+`cf service-connector 13000 10.0.20.100:3306` 
 
+# Weitere Cloud-Plattformen
 In Zukunft können hier Anleitungen weiterer Cloud-Plattformen hinzu kommen.
+Falls Sie OpenOlitor auf einer anderen Plattform betreiben, dann tragen Sie bitte zur Dokumentation bei. Danke!
