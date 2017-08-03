@@ -17,8 +17,8 @@ Das OpenOlitor Branching-Modell basiert auf http://nvie.com/posts/a-successful-g
 REGEX='(?s)(OO-\d+:.+|[Mm]erge.+)'
 
 if ! grep -Pzo "$REGEX" "$1"; then
-	echo "Aborting commit. Commit message does not match the required format." >&2
-	exit 1
+  echo "Aborting commit. Commit message does not match the required format." >&2
+  exit 1
 fi
 
 ```
