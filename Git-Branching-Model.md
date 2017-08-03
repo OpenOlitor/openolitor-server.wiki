@@ -7,6 +7,22 @@ Das OpenOlitor Branching-Modell basiert auf http://nvie.com/posts/a-successful-g
 - Bugfix-Branch: `"""fix\/OO-\d+_\w+""".r` Bsp.: fix/OO-613_streaming_with_chunk_size
 - Commit Message: `"""(?s)(OO-\d+:.+|[Mm]erge.+)""".r`
 
+.git/hooks/commit-msg
+```bash
+#!/bin/sh
+#
+# This hook verifies that the commit message looks appropriate.
+#
+
+REGEX='(?s)(OO-\d+:.+|[Mm]erge.+)'
+
+if ! grep -Pzo "$REGEX" "$1"; then
+	echo "Aborting commit. Commit message does not match the required format." >&2
+	exit 1
+fi
+
+```
+
 ## Branching
 ```
 dev branches       develop     test-prod       fix branches       prod
