@@ -33,7 +33,7 @@ Initializing Mandant1...
 Initializing Mandant2...
 ```
 
-Danach stehen die Datenbanken lokale mittels folgender JDBC URL zur Verfügung:
+Danach stehen die Datenbanken lokal mittels folgender JDBC URL zur Verfügung:
 
 URL  | User | Password
 ------------- | -------------| -------------
